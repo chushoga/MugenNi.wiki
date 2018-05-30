@@ -1,20 +1,22 @@
-<h1>Eien-ni-Jumper</h1>
-
-<h1>CAMERA</h1>
+Endless verticle jumper
+MugenNi
+/* -------------- */
+/* CAMERA */
+/* -------------- */
 OK - orthographic (45 degree) 2.5d
 OK - camera moves with character
 OK - if camera is finished following character: (ZOOM AND PAN)
 OK - move move camera a little(up, down, left, right)
 OK - zoom in, out when finger pinch.
 	
-<hr>
-<h1 style="border-left: 5px; border-bottom: 2px;">WIN CONDITIONS</h1>
-
+/* -------------- */
+/* WIN CONDITIONS */
+/* -------------- */
 - get as far as you can without falling
 
-<hr>
-<h1 style="border-left: 5px; border-bottom: 2px;">MECHANICS</h1>
-
+/* -------------- */
+/* MECHANICS */
+/* -------------- */
 - add conveyer belts
 - 3 lives/chances
 - can gain more chances/hearts from items.
@@ -37,24 +39,24 @@ OK  - rotatate in a circle
 - jump on landing pad to win level.
 - collect items to gain more stamina(this will need some tuning)
 
-<hr>
-<h1 style="border-left: 5px; border-bottom: 2px;">LEVELS</h1>
-
+/* -------------- */
+/* LEVELS */
+/* -------------- */
 - procedural ? NEED TO DECIDE
 - hand made ? NEED TO DECIDE
 
-<hr>
-<h1 style="border-left: 5px; border-bottom: 2px;">MOVEMENT</h1>
-
+/* -------------- */
+/* MOVEMENT */
+/* -------------- */
 OK - no z direction unless on platform
 OK - controls are touch to power
 OK - all direction is forward
 - need stamina to jump.
 - Different characters have different jump abilities?
 
-<hr>
-<h1 style="border-left: 5px; border-bottom: 2px;">INSENTIVES</h1>
-
+/* -------------- */
+/* INSENTIVES */
+/* -------------- */
 - eggs? some gem item collected once a day and for completeing missions 
 	-(they contain new characters and items(stamina/rolls etc))
 	- eggs take time to hatch(after set time they hatch showing that item is inside)
