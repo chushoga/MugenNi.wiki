@@ -17,7 +17,7 @@ OK - zoom in, out when finger pinch.
 /* -------------- */
 /* MECHANICS */
 /* -------------- */
-- add conveyer belts
+OK - add conveyer belts
 - 3 lives/chances
 - can gain more chances/hearts from items.
 - if fall off loose 1 life.
@@ -51,6 +51,7 @@ OK  - rotatate in a circle
 OK - no z direction unless on platform
 OK - controls are touch to power
 OK - all direction is forward
+OK - reset power if held for more than n seconds
 - need stamina to jump.
 - Different characters have different jump abilities?
 
